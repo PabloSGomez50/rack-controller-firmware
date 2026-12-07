@@ -1,3 +1,4 @@
+#include "global_variables.h"
 
 float temp, temp_tmr, temp_copy, temp_tmr_copy;
 int hum, hum_copy;
@@ -8,7 +9,6 @@ bool crit_temp_flag = false;
 bool crit_temp_tmr_flag = false;
 bool crit_rh_flag = false;
 bool smoke_flag = false;
-bool is_door_open = false;
 bool connected = false;
 bool wire_error = false;
 bool module_error = false;
